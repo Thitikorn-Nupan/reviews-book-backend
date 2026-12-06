@@ -1,0 +1,13 @@
+[Unit]
+Description=Reviews Book Backend
+After=network.target
+
+[Service]
+User=root
+WorkingDirectory=/root/apps/spring-boot/apps-deploy/reviews-book/runner
+ExecStart=/usr/bin/java -jar reviews-book-backend-modify-0.0.1-SNAPSHOT.jar --mysql.local.url=jdbc:mysql://localhost:3306/reviews_book_backend_modify --mysql.local.username=ttknp --mysql.local.password=12345 --mysql.driver=com.mysql.cj.jdbc.Driver
+SuccessExitStatus=143
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

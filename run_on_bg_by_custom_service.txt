@@ -1,0 +1,10 @@
+copy your custom service to /etc/systemd/system
+ex, take reviews_book.service file to /etc/systemd/system/reviews_book.service
+
+then reload / start / stop  service by
+sudo systemctl daemon-reload
+sudo systemctl enable reviews_book.service
+sudo systemctl start reviews_book.service
+
+see status
+sudo systemctl status reviews_book.service
